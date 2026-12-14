@@ -156,3 +156,26 @@ python tools/ingest.py --author "ابن القيم" "sources/ابن القيم"
 - **الذكاء الاصطناعي والحدود**: اختيار النموذج، وتعليمات إضافية لأسلوب الإجابة، ورسالة عدم وجود نص، وعدد المقاطع التي يقرؤها النموذج لكل سؤال، ومهلة انتظار المشرف (5 دقائق افتراضيًا)، وحدود الاستخدام، والنشر التلقائي للأسئلة الشائعة أو انتظار موافقتك. أما قاعدة «لا إجابة إلا من المصادر» فثابتة في الخادم ولا تُلغى من اللوحة.
 - **المصادر**: تفعيل أي كتاب أو إيقافه.
 - **الأسئلة الشائعة**: اعتماد الأسئلة أو تثبيتها أو إخفاؤها أو حذفها.
+
+---
+
+## عن المشروع والمساهمة
+
+«بصيرة» (AlaBasirah) مشروع مفتوح المصدر يخدم المجتمع: موقع يجيب عن أسئلة الزوار استنادًا إلى مصادر محددة فقط، مع توثيق كل معلومة بذكر الكتاب والجزء والصفحة، وإمكانية التواصل المباشر مع مشرف.
+
+### الاستخدام
+
+- لاستخدام الموقع: افتح النسخة المنشورة من رابط «About» في صفحة المستودع، واكتب سؤالك في مربع السؤال.
+- لمعاينة الواجهة محليًا: افتح `index.html` أو شغّل خادمًا ثابتًا بسيطًا من جذر المشروع؛ تعمل الواجهة في وضع المعاينة دون إعداد. ولتشغيل المشروع كاملًا اتبع دليل الإعداد والنشر أعلاه (Supabase + GitHub Pages).
+
+### المساهمة
+
+المساهمات مرحب بها لبناء مجتمع حول المشروع: افتح Issue لاقتراح تحسين أو الإبلاغ عن مشكلة، أو أرسل Pull Request مع وصف واضح للتغيير.
+
+### الرخصة
+
+هذا المشروع مرخّص برخصة MIT — انظر ملف [LICENSE](LICENSE).
+
+## About (English)
+
+AlaBasirah (Basira) is an open-source project serving the community: a website that answers visitors' questions using only specified sources, citing the book, volume, and page for each piece of information, with an option to talk to a human moderator. To preview the interface locally, open `index.html` or serve the project root with a simple static server; for a full deployment, follow the setup guide above (Supabase + GitHub Pages). Contributions are welcome via issues and pull requests. Licensed under the MIT License; see [LICENSE](LICENSE).
